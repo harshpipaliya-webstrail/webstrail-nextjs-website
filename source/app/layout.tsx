@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 
 const V = "?v=20260723b";
 
@@ -91,6 +92,17 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         ></script>
 
         {children}
+
+        {/* Folio chatbot widget — loaded after the page is interactive, on every page */}
+        <Script
+          id="folio-chatbot"
+          src="https://api-folio.webstrail.com/folio.js"
+          strategy="afterInteractive"
+          data-app-id="app_1a93660e7b6f4545"
+          data-widget-key="wk_ySwXH5nCxyC2ZWfDB65SjDyQ_j2M9ZFi"
+          data-api-base="https://api-folio.webstrail.com"
+          data-primary="#F0611F"
+        />
       </body>
     </html>
   );
