@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { PageMeta, decode, readContent, readScripts, readStyles } from '@/lib/content';
 import PageScripts from './PageScripts';
+import { applyBanners, BANNER_CSS } from '@/lib/banners';
 
 export function metaFrom(p: PageMeta): Metadata {
   const title = decode(p.title);
@@ -20,11 +21,12 @@ export function metaFrom(p: PageMeta): Metadata {
 }
 
 export function PageView({ p, html: htmlOverride }: { p: PageMeta; html?: string }) {
-  const html = htmlOverride ?? readContent(p.key);
+  const { html, used: hasBanner } = applyBanners(htmlOverride ?? readContent(p.key));
   const styles = p.hasStyles ? readStyles(p.key) : '';
   const scripts = readScripts(p.key);
   return (
     <>
+      {hasBanner ? <style dangerouslySetInnerHTML={{ __html: BANNER_CSS }} /> : null}
       {styles ? <style dangerouslySetInnerHTML={{ __html: styles }} /> : null}
       {p.jsonld.map((block, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: block }} />
