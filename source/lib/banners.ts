@@ -1,6 +1,6 @@
 // Shared promo banners. Content pages are raw HTML, so place the markers
 // <!--BlogPageBanner--> / <!--ServicePageBanner--> where a banner should render.
-const HREF = '/contact/';
+const HREF = '/dental-pms-hipaa-architecture-checklist/';
 const LOGO = '/Webstrail%20Design%20System/assets/webstrail-logo.png';
 
 const arrow =
