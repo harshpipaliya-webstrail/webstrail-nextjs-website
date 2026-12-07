@@ -105,6 +105,13 @@
   
 </style>
 <script src="/api-config.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J3MDD3WDK6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J3MDD3WDK6');
+</script>
 </head>
 <body>
 <div class="site">
@@ -454,12 +461,23 @@
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ say('Please enter a valid email address.', false); return; }
       var original=btn.textContent; btn.disabled=true; btn.textContent='Sending…';
       fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,company:company,email:email,description:description})})
-      .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); form.reset(); say('Thanks — we\u2019ll be in touch within one business day.', true); })
+      .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); form.reset(); gtag('event', 'generate_lead', { page_path: '/contact/' }); say('Thanks — we\u2019ll be in touch within one business day.', true); })
       .catch(function(){ say('Something went wrong. Please email sales@webstrail.com and we\u2019ll set it up.', false); })
       .finally(function(){ btn.disabled=false; btn.textContent=original; });
     });
   })();
 </script>
   <script src="/Webstrail%20Design%20System/ui_kits/website/reveal.js?v=20260723b" defer></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (a) {
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('mailto:sales@webstrail.com') === 0) gtag('event', 'email_click', { page_path: location.pathname });
+    if (h.indexOf('tel:') === 0) gtag('event', 'phone_click', { page_path: location.pathname });
+  }
+  if (e.target.closest('#calendar-button')) gtag('event', 'book_call', { page_path: location.pathname });
+});
+</script>
 </body>
 </html>
