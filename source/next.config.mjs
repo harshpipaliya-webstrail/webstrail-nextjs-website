@@ -109,6 +109,7 @@ const nextConfig = {
     return {
       beforeFiles: [...blogSlugRewrite, ...caseStudySlugRewrite],
       afterFiles: [
+        ...(!isProd ? [{ source: '/contact/', destination: '/contact/index.html' }] : []),
         {
           source: '/case-studies/',
           destination: '/case-studies/index.html',

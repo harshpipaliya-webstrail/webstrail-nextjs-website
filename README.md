@@ -47,9 +47,9 @@ Then deploy the contents of `source/out/` the same way as `site/`.
   their sub-pages).
 - The **static leaf pages** — `contact`, `privacy-policy`, `terms-of-service`,
   `trust-service-center`, and everything under `case-studies/` — live as plain HTML
-  in `source/public/`. The dev server does **not** serve those at their clean
-  `/contact/` style URLs (you'll see a 404 in dev); they are included correctly in
-  the production build (`npm run build` → `out/`) and in the shipped `site/` folder.
+  in `source/public/`. A dev-only rewrite serves the contact page at `/contact/`;
+  other static leaf pages are included correctly in the production build
+  (`npm run build` → `out/`) and in the shipped `site/` folder.
 - To preview the **complete** site exactly as it deploys, run `npm run build` and
   serve `out/` with any static server, e.g. `npx serve out`.
 - Note: `next.config.mjs` applies `output: 'export'` for `next build` only. This is
