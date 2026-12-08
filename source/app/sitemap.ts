@@ -61,7 +61,6 @@ function getManifestPages(): MetadataRoute.Sitemap {
       if (item.redirectTo) continue; // Skip redirect stubs
 
       const slugPath = item.slug && item.slug.length ? '/' + item.slug.join('/') + '/' : '/';
-      if (slugPath === '/resources/') continue; // Redirects to /blog/ via nginx
       const contentFile = join(contentDir, (item.key || 'home') + '.html');
 
       let lastModified: Date = new Date();
