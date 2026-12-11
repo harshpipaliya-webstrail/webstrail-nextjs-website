@@ -202,8 +202,8 @@
       "platform-integrations"
     ],
     "key": "services__platform-integrations",
-    "title": "Dental PMS Integration Services | Webstrail",
-    "description": "Dental PMS integration, APIs, data migration, and a unified data layer — Open Dental, Dentrix, Eaglesoft, Denticon, CareStack and more, built by Webstrail.",
+    "title": "Dental PMS Integration: Open Dental, Dentrix, Eaglesoft API",
+    "description": "Read and write across the PMS you run: how two-way integration works with Open Dental, Dentrix, Eaglesoft, Denticon and CareStack, plus safe migration.",
     "canonical": "https://webstrail.com/services/platform-integrations/",
     "ogImage": "https://webstrail.com/og-image.png",
     "jsonld": [
@@ -892,8 +892,8 @@
       "open-dental-vs-dentrix-vs-eaglesoft-integration-guide"
     ],
     "key": "blog__open-dental-vs-dentrix-vs-eaglesoft-integration-guide",
-    "title": "Open Dental vs Dentrix vs Eaglesoft Compared (2026 Guide)",
-    "description": "Open Dental vs Dentrix vs Eaglesoft compared: features, pricing, APIs and integration difficulty, plus which PMS fits solo practices, groups and DSOs.",
+    "title": "Open Dental vs Dentrix (Ascend) vs Eaglesoft: API and Sync",
+    "description": "How Open Dental, Dentrix (and Ascend) and Eaglesoft expose data: what each API and database allows, where write-back breaks, and what two-way sync takes.",
     "canonical": "https://webstrail.com/blog/open-dental-vs-dentrix-vs-eaglesoft-integration-guide/",
     "ogImage": "https://webstrail.com/og-image.png",
     "jsonld": [
@@ -940,8 +940,8 @@
       "what-is-a-dso-dental-support-organization"
     ],
     "key": "blog__what-is-a-dso-dental-support-organization",
-    "title": "What Is a DSO (Dental Support Organization)? | Webstrail",
-    "description": "What is a DSO (Dental Support Organization)? A clear explanation of the model, how DSOs grow, and the software that lets a multi-location group run as one business.",
+    "title": "What Is a DSO? Software and Integration for Dental Groups",
+    "description": "What a DSO is, how dental support organizations grow, why many locations and many PMSs are the core challenge, and what DSO software has to do.",
     "canonical": "https://webstrail.com/blog/what-is-a-dso-dental-support-organization/",
     "ogImage": "https://webstrail.com/og-image.png",
     "jsonld": [
