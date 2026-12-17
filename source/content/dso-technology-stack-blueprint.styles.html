@@ -227,28 +227,62 @@
     text-decoration: underline;
   }
 
-  .bp-thanks { text-align: left; }
-  .bp-thanks.is-shown { animation: bpPop 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
-  @keyframes bpPop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-  .bp-ok {
-    width: 48px;
-    height: 48px;
+  .bp-toast {
+    position: fixed;
+    top: 84px;
+    right: 24px;
+    z-index: 9999;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 400px;
+    padding: 16px 18px;
+    background: #fff;
+    color: #1b2433;
+    border: 1px solid #ccebd8;
+    border-left: 4px solid #1f9d55;
+    border-radius: 12px;
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+    animation: bpPop 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .bp-toast[hidden] { display: none; }
+  .bp-toast__ic {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     background: #e9f6ee;
     color: #1f9d55;
-    display: inline-grid;
+    display: grid;
     place-items: center;
-    margin-bottom: 12px;
   }
-  .bp-ok svg { width: 24px; height: 24px; }
-  .bp-thanks h2 { margin: 0 0 12px; }
-  .bp-thanks p {
-    font-size: 15.5px;
-    line-height: 1.65;
-    color: #334155;
+  .bp-toast__ic svg { width: 18px; height: 18px; }
+  .bp-toast__body { flex: 1; min-width: 0; }
+  .bp-toast__body strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b2433;
+    margin-bottom: 4px;
+  }
+  .bp-toast__body p {
     margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #475569;
   }
-  .bp-thanks p + p { margin-top: 12px; }
+  .bp-toast__close {
+    flex: 0 0 auto;
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 4px;
+  }
+  .bp-toast__close:hover { color: #1b2433; }
+  @keyframes bpPop { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
   @media (max-width: 960px) {
     .bp-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -258,5 +292,6 @@
       position: static;
     }
     .bp-card { padding: 24px 20px; }
+    .bp-toast { left: 16px; right: 16px; max-width: none; top: 76px; }
   }
 </style>
