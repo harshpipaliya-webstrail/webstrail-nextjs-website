@@ -101,18 +101,17 @@
                   <p class="bp-consent">We use your email to send you this guide. We do not sell your personal information, and you can opt out of anything else at any time. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
                 </form>
               </div>
-
-              <div id="bpThanks" class="bp-thanks" hidden>
-                <span class="bp-ok" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span>
-                <h2>Your blueprint is on its way</h2>
-                <p>Check your inbox in the next couple of minutes. The PDF is 11 pages, and the checklist sits on its own page so you can print it.</p>
-                <p>If it does not arrive, reply to the email and we will send it again.</p>
-                <a id="bpDownloadLink" class="bp-btn" href="#" target="_blank" rel="noopener" download hidden>
-                  <span class="bp-btn__t">Download the blueprint <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-                </a>
-              </div>
             </div>
           </aside>
+
+          <div id="bpToast" class="bp-toast" role="status" aria-live="polite" hidden>
+            <span class="bp-toast__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span>
+            <div class="bp-toast__body">
+              <strong>Your blueprint is on its way</strong>
+              <p>Check your inbox in the next couple of minutes. The PDF is 11 pages, and the checklist sits on its own page so you can print it.</p>
+            </div>
+            <button type="button" class="bp-toast__close" id="bpToastClose" aria-label="Close notification">&times;</button>
+          </div>
 
           <div class="bp-bottom">
             <div class="bp-prose">
