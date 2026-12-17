@@ -1187,5 +1187,18 @@
     "jsonld": [],
     "hasStyles": true,
     "hasScripts": true
+  },
+  {
+    "slug": [
+      "dso-technology-stack-blueprint"
+    ],
+    "key": "dso-technology-stack-blueprint",
+    "title": "DSO Technology Stack Blueprint: What to Standardise First",
+    "description": "A layer-by-layer guide for DSO ops and IT leads: what each layer does, what should never vary across locations, and the order to fix it in.",
+    "canonical": "https://webstrail.com/dso-technology-stack-blueprint/",
+    "ogImage": "https://webstrail.com/og-image.png",
+    "jsonld": [],
+    "hasStyles": true,
+    "hasScripts": true
   }
 ]

@@ -308,7 +308,7 @@
 </url>
 <url>
 <loc>https://webstrail.com/resources/</loc>
-<lastmod>2026-12-07T09:10:42.165Z</lastmod>
+<lastmod>2026-12-15T08:41:31.367Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -344,7 +344,7 @@
 </url>
 <url>
 <loc>https://webstrail.com/blog/what-is-a-dso-dental-support-organization/</loc>
-<lastmod>2026-12-07T09:10:42.150Z</lastmod>
+<lastmod>2026-12-15T08:41:31.399Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -363,6 +363,12 @@
 <url>
 <loc>https://webstrail.com/dental-pms-hipaa-architecture-checklist/</loc>
 <lastmod>2026-12-07T09:10:42.156Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://webstrail.com/dso-technology-stack-blueprint/</loc>
+<lastmod>2026-12-15T11:04:33.534Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
